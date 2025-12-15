@@ -1,0 +1,72 @@
+# Credenciales y tokens (NUNCA compartir)
+credentials/google-credentials.json
+credentials/token.json
+*.json
+!package.json
+!package-lock.json
+
+# Variables de entorno (contiene información sensible)
+.env
+.env.local
+.env.*.local
+# PERO incluir .env.example (es una plantilla)
+!.env.example
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv/
+
+# Logs y bases de datos
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Datos procesados y salidas
+data/output/
+data/processed/
+*.txt
+!requirements.txt
+!README.txt
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de build
+build/
+dist/
+*.egg-info/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.cache
+
+# Lock files (opcional - algunos prefieren incluirlos)
+# uv.lock
+
+# Archivos de documentación personal/local
+ARCHIVOS_PARA_COMPARTIR.md
+GUIA_GITHUB.md
+INCLUIR_AL_COMPARTIR.txt
+
